@@ -1,1 +1,2 @@
-alert("Hello! Welcome to my first JavaScript project.");
+
+window.alert("Hello! I am learning JavaScript and exploring web development.");
